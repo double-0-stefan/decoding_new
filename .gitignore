@@ -1,0 +1,7 @@
+.venv/
+.vscode
+*.fif
+decoding_new/__pycache__/
+__pycache__/
+/update_git.sh
+update*
